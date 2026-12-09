@@ -24,7 +24,6 @@ tools       pnpm · Git · Docker · Figma · PostgreSQL
 </picture>
 
 <br><br>
-
 <p align="center">
   <code>just vibing</code>
   &nbsp;·&nbsp; <a href="https://discord.com/users/715548813896581222"><b>discord</b></a>
