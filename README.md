@@ -1,4 +1,3 @@
-<!-- ═══════════ ШАПКА: Infinity ═══════════ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0f1a,45:1b3a6b,75:4fc3ff,100:9b5cff&height=220&section=header&text=Ruslan&fontSize=70&fontColor=f2f6ff&fontAlignY=45&animation=fadeIn" width="100%"/>
 
 <div align="center">
@@ -7,7 +6,7 @@
 <br/><sub>gif: <a href="https://tenor.com/view/jujutsu-kaisen-gojo-gif-10431840792508096732">Tenor</a></sub>
 
 <a href="https://github.com/buslan07">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4FC3FF&center=true&vCenter=true&width=620&lines=%E2%88%9E+Infinity+is+on.+Bugs+can%E2%80%99t+touch+me;Rust+%E2%80%A2+Discord+client+modding;Throughout+heaven+and+earth%2C+I+alone+ship" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4FC3FF&center=true&vCenter=true&width=620&lines=Rust+%E2%80%A2+Discord+client+modding;Working+on+phoecord" alt="typing"/>
 </a>
 
 <br/>
@@ -21,30 +20,23 @@
 
 ---
 
-### `🔵 Lapse Blue` — about
+### About
 
-```rust
-struct Ruslan;
+- Rust developer
+- Working on [phoecord](https://github.com/Nanda070/phoecord): plugins & loader
 
-impl Sorcerer for Ruslan {
-    const TECHNIQUE: &str = "Limitless (Rust edition)";
-    const WORKING_ON: &str = "phoecord — plugins & loader";
-    const GRADE: Grade = Grade::Special;
-}
-```
-
-### `🔴 Reversal Red` — stats
+### Stats
 
 <div align="center">
   <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=buslan07&theme=tokyonight"/>  <br/>
   <img src="https://streak-stats.demolab.com?user=buslan07&hide_border=true&background=0d0f1a&ring=9b5cff&fire=4fc3ff&currStreakLabel=4fc3ff&sideLabels=f2f6ff&currStreakNum=f2f6ff&sideNums=f2f6ff&dates=8b93b0&stroke=1b3a6b"/>
 </div>
 
-### `🟣 Hollow Purple` — activity
+### Activity
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=buslan07&theme=tokyonight"/>
 
-### `∞ Unlimited Void` — contributions
+### Contributions
 
 <!-- анимированная сетка коммитов, её рисует .github/workflows/snake.yml -->
 
