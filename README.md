@@ -1,5 +1,5 @@
 <!-- ═══════════ ШАПКА: Infinity ═══════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0f1a,45:1b3a6b,75:4fc3ff,100:9b5cff&height=220&section=header&text=Ruslan&fontSize=70&fontColor=f2f6ff&fontAlignY=38&desc=domain%20expansion%3A%20unlimited%20code&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0f1a,45:1b3a6b,75:4fc3ff,100:9b5cff&height=220&section=header&text=Ruslan&fontSize=70&fontColor=f2f6ff&fontAlignY=45&animation=fadeIn" width="100%"/>
 
 <div align="center">
 
