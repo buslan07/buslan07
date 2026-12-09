@@ -7,7 +7,7 @@
 <br/><sub>gif: <a href="https://tenor.com/view/jujutsu-kaisen-gojo-gif-10431840792508096732">Tenor</a></sub>
 
 <a href="https://github.com/buslan07">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4FC3FF&center=true&vCenter=true&width=620&lines=%E2%88%9E+Infinity+is+on.+Bugs+can%E2%80%99t+touch+me;Rust+%E2%80%A2+Discord+client+modding;Six+Eyes+on+every+PR;Throughout+heaven+and+earth%2C+I+alone+ship" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4FC3FF&center=true&vCenter=true&width=620&lines=%E2%88%9E+Infinity+is+on.+Bugs+can%E2%80%99t+touch+me;Rust+%E2%80%A2+Discord+client+modding;Throughout+heaven+and+earth%2C+I+alone+ship" alt="typing"/>
 </a>
 
 <br/>
