@@ -45,14 +45,14 @@ impl Sorcerer for Ruslan {
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=buslan07&theme=tokyonight"/>
 
-<!-- UNLIMITED VOID: раскомментировать после первого прогона .github/workflows/snake.yml
 ### `∞ Unlimited Void` — contributions
+
+<!-- анимированная сетка коммитов, её рисует .github/workflows/snake.yml -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/buslan07/buslan07/output/gojo-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/buslan07/buslan07/output/gojo-snake.svg"/>
   <img width="100%" alt="contribution animation" src="https://raw.githubusercontent.com/buslan07/buslan07/output/gojo-snake-dark.svg"/>
 </picture>
--->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9b5cff,40:4fc3ff,100:0d0f1a&height=120&section=footer" width="100%"/>
