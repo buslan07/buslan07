@@ -37,9 +37,7 @@ impl Sorcerer for Ruslan {
 ### `🔴 Reversal Red` — stats
 
 <div align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=buslan07&theme=tokyonight"/>
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=buslan07&theme=tokyonight"/>
-  <br/>
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=buslan07&theme=tokyonight"/>  <br/>
   <img src="https://streak-stats.demolab.com?user=buslan07&hide_border=true&background=0d0f1a&ring=9b5cff&fire=4fc3ff&currStreakLabel=4fc3ff&sideLabels=f2f6ff&currStreakNum=f2f6ff&sideNums=f2f6ff&dates=8b93b0&stroke=1b3a6b"/>
 </div>
 
